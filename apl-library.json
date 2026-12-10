@@ -3,7 +3,7 @@
  "package": "oschmod",
  "version": "1.0.0",
  "title": "مكتبة oschmod للغة APL",
- "description": "مكتبة oschmod للغة APL. كلمات عربية للغة APL تلف حزمة oschmod.",
+ "description": "ضبط أذونات الملفات على ويندوز وماك ولينكس بأسماء عربية: النسخ والطباعة.",
  "entry": "oschmod_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
